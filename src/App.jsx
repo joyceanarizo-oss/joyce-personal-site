@@ -58,7 +58,7 @@ export default function App() {
             <section id="contact" className="info-section">
               <h2 className="section-heading">Contact</h2>
               <div className="contact-info">
-                <div>099608046934</div>
+                <div>099-608-04693</div>
                 
                 <div>joycean.arizo@evsu.edu.ph</div>
               </div>
