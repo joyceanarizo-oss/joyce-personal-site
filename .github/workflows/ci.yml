@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "dev-joyce", "develop", "main" ]
   pull_request:
-    branches: [ "develop", "main"]
+    branches: [ "develop", "main" ]
 
 jobs:
   build:
